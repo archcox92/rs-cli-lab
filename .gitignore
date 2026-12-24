@@ -1,0 +1,4 @@
+# rs-cli-lab (archcox92) local ignores
+*.swo
+coverage/
+target/
